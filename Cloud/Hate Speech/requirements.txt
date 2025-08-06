@@ -1,12 +1,12 @@
 # Function dependencies, for example:
 # package>=version
 
-Flask==1.0.2
+Flask==2.2.5
 simpletransformers==0.61.4
-transformers==4.6.0
+transformers==4.53.0
 gunicorn==20.1.0
 torch==1.8.1
-tensorflow==2.5.0
+tensorflow==2.12.1
 flax==0.3.4
 tqdm<4.50.0,>=4.27
 click<8.0,>=7.0
